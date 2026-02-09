@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/ahmet-humeyra/static/css/main.65c1cbda.css",
+    "main.js": "/ahmet-humeyra/static/js/main.77b55c43.js",
+    "static/js/453.b621ca48.chunk.js": "/ahmet-humeyra/static/js/453.b621ca48.chunk.js",
+    "static/media/image copy 2.png": "/ahmet-humeyra/static/media/image copy 2.c7488cbd289d2802d23f.png",
+    "static/media/image.png": "/ahmet-humeyra/static/media/image.ec0d7e6412c94397c19f.png",
+    "static/media/image copy.png": "/ahmet-humeyra/static/media/image copy.4fee0497e7f2572ff877.png",
+    "static/media/gif.gif": "/ahmet-humeyra/static/media/gif.e39dfff55449f4c5ec85.gif",
+    "static/media/image copy 3.png": "/ahmet-humeyra/static/media/image copy 3.2a173c9a2936ff1008fb.png",
+    "static/media/image copy 5.png": "/ahmet-humeyra/static/media/image copy 5.864dcec10e6c516662a7.png",
+    "static/media/image copy 6.png": "/ahmet-humeyra/static/media/image copy 6.fdfd53788b8c416d561e.png",
+    "static/media/image copy 4.png": "/ahmet-humeyra/static/media/image copy 4.809ccc239c07ffa42edb.png",
+    "index.html": "/ahmet-humeyra/index.html",
+    "main.65c1cbda.css.map": "/ahmet-humeyra/static/css/main.65c1cbda.css.map",
+    "main.77b55c43.js.map": "/ahmet-humeyra/static/js/main.77b55c43.js.map",
+    "453.b621ca48.chunk.js.map": "/ahmet-humeyra/static/js/453.b621ca48.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.65c1cbda.css",
+    "static/js/main.77b55c43.js"
+  ]
+}
